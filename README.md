@@ -101,11 +101,9 @@ Kimi K3 uses multi latent attention (MLA) with about 576 floats for each KV late
 
 The information capacity of BR SWA is bounded by
 
-$$\sum_{i=1}^{N} (W_i - 1) \cdot 2 d_{\mathrm{kv}} \cdot p,$$
+$$\sum_{i=1}^{N} W_i \cdot 2 d_{\mathrm{kv}} \cdot p,$$
 
 where $d_{\mathrm{kv}}$ is the KV dimension per layer (equal to $d$ for MHA, $H_{\mathrm{kv}} d_h$ for GQA, or half the compressed latent size for MLA, with the factor of $2$ for keys and values) and $p$ is the float precision in bits (or bytes).
-
-If a window size is 1, there can be no information propagation from one token to the next, so the state capacity for that layer is 0.
 
 Compute scales linearly with window size as $\mathcal{O}(T \cdot W \cdot L)$ (i.e., $\mathcal{O}(W)$ per token per pass), remaining $\mathcal{O}(T)$ as long as the window sizes are fixed. The consequence of fixed window sizes is that information capacity is bounded, but it can be set as large as one wants.
 
