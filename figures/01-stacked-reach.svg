@@ -1,0 +1,142 @@
+<svg width="1200" height="676" viewBox="0 0 1200 676" xmlns="http://www.w3.org/2000/svg" xml:space="preserve" role="img" aria-labelledby="fig1title fig1desc">
+<title id="fig1title">Two layers can carry a signal four positions</title><desc id="fig1desc">With a three-position causal window, layer 1 can move information from position 0 to 2. Layer 2 can then move it from 2 to 4. The lighter blue nodes are also reachable from 0.</desc>
+<rect x="0" y="0" width="1200" height="676" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="44" y="45" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#1B57C8" letter-spacing="1.6">01   /   STACKED SWA</text>
+<text x="1156" y="45" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="400" text-anchor="end" fill="#50637B" letter-spacing="0">W = 3    N = 2</text>
+<text x="42" y="98" font-family="Georgia, serif" font-size="42" font-weight="700" text-anchor="start" fill="#142842" letter-spacing="-0.85">Two layers can carry a signal four positions</text>
+<g aria-label="Attention connections into layer 1">
+<path d="M232 501L232 367" fill="none" stroke="#B3CDF7" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M232 501L340 367" fill="none" stroke="#B3CDF7" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M232 501L448 367" fill="none" stroke="#B3CDF7" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M340 501L340 367" fill="none" stroke="#DEE6F0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M340 501L448 367" fill="none" stroke="#DEE6F0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M340 501L556 367" fill="none" stroke="#DEE6F0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M448 501L448 367" fill="none" stroke="#DEE6F0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M448 501L556 367" fill="none" stroke="#DEE6F0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M448 501L664 367" fill="none" stroke="#DEE6F0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M556 501L556 367" fill="none" stroke="#DEE6F0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M556 501L664 367" fill="none" stroke="#DEE6F0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M556 501L772 367" fill="none" stroke="#DEE6F0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M664 501L664 367" fill="none" stroke="#DEE6F0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M664 501L772 367" fill="none" stroke="#DEE6F0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M664 501L880 367" fill="none" stroke="#DEE6F0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M772 501L772 367" fill="none" stroke="#DEE6F0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M772 501L880 367" fill="none" stroke="#DEE6F0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M772 501L988 367" fill="none" stroke="#DEE6F0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M880 501L880 367" fill="none" stroke="#DEE6F0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M880 501L988 367" fill="none" stroke="#DEE6F0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M880 501L1096 367" fill="none" stroke="#DEE6F0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M988 501L988 367" fill="none" stroke="#DEE6F0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M988 501L1096 367" fill="none" stroke="#DEE6F0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1096 501L1096 367" fill="none" stroke="#DEE6F0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g aria-label="Attention connections into layer 2">
+<path d="M232 367L232 233" fill="none" stroke="#B3CDF7" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M232 367L340 233" fill="none" stroke="#B3CDF7" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M232 367L448 233" fill="none" stroke="#B3CDF7" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M340 367L340 233" fill="none" stroke="#B3CDF7" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M340 367L448 233" fill="none" stroke="#B3CDF7" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M340 367L556 233" fill="none" stroke="#B3CDF7" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M448 367L448 233" fill="none" stroke="#B3CDF7" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M448 367L556 233" fill="none" stroke="#B3CDF7" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M448 367L664 233" fill="none" stroke="#B3CDF7" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M556 367L556 233" fill="none" stroke="#DEE6F0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M556 367L664 233" fill="none" stroke="#DEE6F0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M556 367L772 233" fill="none" stroke="#DEE6F0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M664 367L664 233" fill="none" stroke="#DEE6F0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M664 367L772 233" fill="none" stroke="#DEE6F0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M664 367L880 233" fill="none" stroke="#DEE6F0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M772 367L772 233" fill="none" stroke="#DEE6F0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M772 367L880 233" fill="none" stroke="#DEE6F0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M772 367L988 233" fill="none" stroke="#DEE6F0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M880 367L880 233" fill="none" stroke="#DEE6F0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M880 367L988 233" fill="none" stroke="#DEE6F0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M880 367L1096 233" fill="none" stroke="#DEE6F0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M988 367L988 233" fill="none" stroke="#DEE6F0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M988 367L1096 233" fill="none" stroke="#DEE6F0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1096 367L1096 233" fill="none" stroke="#DEE6F0" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<path d="M258.3 484.7 L419.1 384.9" fill="none" stroke="#1B57C8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M411.3 400.7 L419.1 384.9 401.5 384.9" fill="none" stroke="#1B57C8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="311.0" y="397.0" width="32" height="24" rx="4" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="327.0" y="416.0" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#1B57C8" letter-spacing="0">+2</text>
+<path d="M474.3 350.7 L635.1 250.9" fill="none" stroke="#1B57C8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M627.3 266.7 L635.1 250.9 617.5 250.9" fill="none" stroke="#1B57C8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="527.0" y="263.0" width="32" height="24" rx="4" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="543.0" y="282.0" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#1B57C8" letter-spacing="0">+2</text>
+<g aria-label="Input">
+<text x="46" y="509" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#142842" letter-spacing="0">Input</text>
+<circle cx="232" cy="501" r="26" fill="#1B57C8" stroke="#1B57C8" stroke-width="1.8"/>
+<text x="232" y="508.48" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#FFFFFF" letter-spacing="0">0</text>
+<circle cx="340" cy="501" r="26" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="340" y="508.48" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">1</text>
+<circle cx="448" cy="501" r="26" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="448" y="508.48" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">2</text>
+<circle cx="556" cy="501" r="26" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="556" y="508.48" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">3</text>
+<circle cx="664" cy="501" r="26" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="664" y="508.48" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">4</text>
+<circle cx="772" cy="501" r="26" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="772" y="508.48" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">5</text>
+<circle cx="880" cy="501" r="26" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="880" y="508.48" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">6</text>
+<circle cx="988" cy="501" r="26" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="988" y="508.48" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">7</text>
+<circle cx="1096" cy="501" r="26" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="1096" y="508.48" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">8</text>
+</g>
+<g aria-label="SWA 1">
+<text x="46" y="375" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#142842" letter-spacing="0">SWA 1</text>
+<circle cx="232" cy="367" r="26" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<text x="232" y="374.48" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#1B57C8" letter-spacing="0">0</text>
+<circle cx="340" cy="367" r="26" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<text x="340" y="374.48" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#1B57C8" letter-spacing="0">1</text>
+<circle cx="448" cy="367" r="26" fill="#1B57C8" stroke="#1B57C8" stroke-width="1.8"/>
+<text x="448" y="374.48" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#FFFFFF" letter-spacing="0">2</text>
+<circle cx="556" cy="367" r="26" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="556" y="374.48" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">3</text>
+<circle cx="664" cy="367" r="26" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="664" y="374.48" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">4</text>
+<circle cx="772" cy="367" r="26" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="772" y="374.48" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">5</text>
+<circle cx="880" cy="367" r="26" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="880" y="374.48" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">6</text>
+<circle cx="988" cy="367" r="26" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="988" y="374.48" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">7</text>
+<circle cx="1096" cy="367" r="26" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="1096" y="374.48" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">8</text>
+</g>
+<g aria-label="SWA 2">
+<text x="46" y="241" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#142842" letter-spacing="0">SWA 2</text>
+<circle cx="232" cy="233" r="26" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<text x="232" y="240.48" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#1B57C8" letter-spacing="0">0</text>
+<circle cx="340" cy="233" r="26" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<text x="340" y="240.48" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#1B57C8" letter-spacing="0">1</text>
+<circle cx="448" cy="233" r="26" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<text x="448" y="240.48" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#1B57C8" letter-spacing="0">2</text>
+<circle cx="556" cy="233" r="26" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<text x="556" y="240.48" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#1B57C8" letter-spacing="0">3</text>
+<circle cx="664" cy="233" r="26" fill="#1B57C8" stroke="#1B57C8" stroke-width="1.8"/>
+<text x="664" y="240.48" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#FFFFFF" letter-spacing="0">4</text>
+<circle cx="772" cy="233" r="26" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="772" y="240.48" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">5</text>
+<circle cx="880" cy="233" r="26" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="880" y="240.48" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">6</text>
+<circle cx="988" cy="233" r="26" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="988" y="240.48" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">7</text>
+<circle cx="1096" cy="233" r="26" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="1096" y="240.48" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">8</text>
+</g>
+<path d="M232 189v-11H664v11" fill="none" stroke="#1B57C8" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="448.0" y="165" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#1B57C8" letter-spacing="0">4 positions in one pass</text>
+<text x="742" y="166" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#50637B" letter-spacing="0">Each token attends to itself</text>
+<text x="742" y="194" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#50637B" letter-spacing="0">and up to two earlier tokens.</text>
+<path d="M44 568H1156" fill="none" stroke="#CBD7E5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="58" cy="619" r="11" fill="#1B57C8" stroke="#1B57C8" stroke-width="1.8"/>
+<text x="81" y="626" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#50637B" letter-spacing="0">Farthest path</text>
+<circle cx="268" cy="619" r="11" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<text x="291" y="626" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#50637B" letter-spacing="0">Also reachable</text>
+<circle cx="489" cy="619" r="11" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="512" y="626" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#50637B" letter-spacing="0">Out of reach</text>
+<text x="1156" y="627" font-family="Menlo, Consolas, monospace" font-size="25" font-weight="700" text-anchor="end" fill="#142842" letter-spacing="0">reachS = 2 × (3 − 1) = 4</text>
+</svg>

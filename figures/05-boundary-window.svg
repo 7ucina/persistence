@@ -1,0 +1,61 @@
+<svg width="1200" height="694" viewBox="0 0 1200 694" xmlns="http://www.w3.org/2000/svg" xml:space="preserve" role="img" aria-labelledby="fig5title fig5desc">
+<title id="fig5title">What changes at the BOB token?</title><desc id="fig5desc">For SWA 2 on the first pass of block B, the window at the beginning-of-block token contains the final two entries from block A and the BOB token itself. One prior entry remains at 5 and none at 6. Information may still propagate through current-block states.</desc>
+<rect x="0" y="0" width="1200" height="694" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="44" y="45" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#1B57C8" letter-spacing="1.6">05   /   BEGINNING OF BLOCK</text>
+<text x="1156" y="45" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="400" text-anchor="end" fill="#50637B" letter-spacing="0">W = 3    N = 2    L = 2</text>
+<text x="42" y="98" font-family="Georgia, serif" font-size="42" font-weight="700" text-anchor="start" fill="#142842" letter-spacing="-0.85">What changes at the BOB token?</text>
+<path d="M257 187v-11H586v11" fill="none" stroke="#BA4C1B" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="421.5" y="163" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#BA4C1B" letter-spacing="0">Block A  ·  Pass 2</text>
+<path d="M615 187v-11H1121v11" fill="none" stroke="#1B57C8" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="868.0" y="163" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#1B57C8" letter-spacing="0">Block B  ·  Pass 1</text>
+<text x="333" y="233" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#142842" letter-spacing="0">2</text>
+<path d="M333 252V542" fill="none" stroke="#CBD7E5" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 8"/>
+<text x="511" y="233" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#142842" letter-spacing="0">3</text>
+<path d="M511 252V542" fill="none" stroke="#CBD7E5" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 8"/>
+<text x="689" y="233" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#142842" letter-spacing="0">BOB (4)</text>
+<path d="M689 252V542" fill="none" stroke="#CBD7E5" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 8"/>
+<text x="867" y="233" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#142842" letter-spacing="0">5</text>
+<path d="M867 252V542" fill="none" stroke="#CBD7E5" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 8"/>
+<text x="1045" y="233" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#142842" letter-spacing="0">6</text>
+<path d="M1045 252V542" fill="none" stroke="#CBD7E5" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 8"/>
+<text x="44" y="232" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#50637B" letter-spacing="0">Position</text>
+<path d="M600 194V549" fill="none" stroke="#8A9BAF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 7"/>
+<g aria-label="Window at position 4">
+<text x="44" y="314" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#142842" letter-spacing="0">At BOB</text>
+<rect x="257" y="268" width="508" height="76" rx="16" fill="#F5F8FC" stroke="#BCCBDF" stroke-width="2"/>
+<rect x="270" y="280" width="126" height="52" rx="10" fill="#FFE9D9" stroke="none" stroke-width="1"/>
+<text x="333" y="313" font-family="Menlo, Consolas, monospace" font-size="21" font-weight="700" text-anchor="middle" fill="#BA4C1B" letter-spacing="0">KV 2</text>
+<rect x="448" y="280" width="126" height="52" rx="10" fill="#FFE9D9" stroke="none" stroke-width="1"/>
+<text x="511" y="313" font-family="Menlo, Consolas, monospace" font-size="21" font-weight="700" text-anchor="middle" fill="#BA4C1B" letter-spacing="0">KV 3</text>
+<rect x="626" y="280" width="126" height="52" rx="10" fill="#1B57C8" stroke="none" stroke-width="1"/>
+<text x="689" y="313" font-family="Menlo, Consolas, monospace" font-size="21" font-weight="700" text-anchor="middle" fill="#FFFFFF" letter-spacing="0">BOB</text>
+</g>
+<g aria-label="Window at position 5">
+<text x="44" y="412" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#142842" letter-spacing="0">One token later</text>
+<rect x="435" y="366" width="508" height="76" rx="16" fill="#F5F8FC" stroke="#BCCBDF" stroke-width="2"/>
+<rect x="448" y="378" width="126" height="52" rx="10" fill="#FFE9D9" stroke="none" stroke-width="1"/>
+<text x="511" y="411" font-family="Menlo, Consolas, monospace" font-size="21" font-weight="700" text-anchor="middle" fill="#BA4C1B" letter-spacing="0">KV 3</text>
+<rect x="626" y="378" width="126" height="52" rx="10" fill="#DEEBFF" stroke="none" stroke-width="1"/>
+<text x="689" y="411" font-family="Menlo, Consolas, monospace" font-size="21" font-weight="700" text-anchor="middle" fill="#1B57C8" letter-spacing="0">BOB</text>
+<rect x="804" y="378" width="126" height="52" rx="10" fill="#1B57C8" stroke="none" stroke-width="1"/>
+<text x="867" y="411" font-family="Menlo, Consolas, monospace" font-size="21" font-weight="700" text-anchor="middle" fill="#FFFFFF" letter-spacing="0">KV 5</text>
+</g>
+<g aria-label="Window at position 6">
+<text x="44" y="510" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#142842" letter-spacing="0">Two tokens later</text>
+<rect x="613" y="464" width="508" height="76" rx="16" fill="#F5F8FC" stroke="#BCCBDF" stroke-width="2"/>
+<rect x="626" y="476" width="126" height="52" rx="10" fill="#DEEBFF" stroke="none" stroke-width="1"/>
+<text x="689" y="509" font-family="Menlo, Consolas, monospace" font-size="21" font-weight="700" text-anchor="middle" fill="#1B57C8" letter-spacing="0">BOB</text>
+<rect x="804" y="476" width="126" height="52" rx="10" fill="#DEEBFF" stroke="none" stroke-width="1"/>
+<text x="867" y="509" font-family="Menlo, Consolas, monospace" font-size="21" font-weight="700" text-anchor="middle" fill="#1B57C8" letter-spacing="0">KV 5</text>
+<rect x="982" y="476" width="126" height="52" rx="10" fill="#1B57C8" stroke="none" stroke-width="1"/>
+<text x="1045" y="509" font-family="Menlo, Consolas, monospace" font-size="21" font-weight="700" text-anchor="middle" fill="#FFFFFF" letter-spacing="0">KV 6</text>
+</g>
+<path d="M44 579H1156" fill="none" stroke="#CBD7E5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="45" y="609" width="26" height="21" rx="4" fill="#FFE9D9" stroke="none" stroke-width="1"/>
+<text x="85" y="628" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#50637B" letter-spacing="0">Prior block’s final KVs</text>
+<rect x="390" y="609" width="26" height="21" rx="4" fill="#DEEBFF" stroke="none" stroke-width="1"/>
+<text x="430" y="628" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#50637B" letter-spacing="0">Current block’s earlier KVs</text>
+<rect x="780" y="609" width="26" height="21" rx="4" fill="#1B57C8" stroke="none" stroke-width="1"/>
+<text x="820" y="628" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#50637B" letter-spacing="0">Current token’s KV</text>
+<text x="44" y="670" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#142842" letter-spacing="0">After two shifts, any influence from block A must travel through block B’s states.</text>
+</svg>

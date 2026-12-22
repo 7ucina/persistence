@@ -1,0 +1,168 @@
+<svg width="1200" height="870" viewBox="0 0 1200 870" xmlns="http://www.w3.org/2000/svg" xml:space="preserve" role="img" aria-labelledby="fig6title fig6desc">
+<title id="fig6title">Block recurrence with attention across depth</title><desc id="fig6desc">Each sequence block starts with BOB and 256 real tokens. After embedding and RMSNorm, the two-layer Prelude runs once. The four-layer Core runs four times per block with shared weights. Each loop reads prior keys and values, but only the final loop updates the cache. The two-layer Coda runs once. DepthMix combines each token’s embedding, prior depth blocks and live residual. The output mix precedes BOB and padding removal, final RMSNorm and the untied projection.</desc>
+<rect x="0" y="0" width="1200" height="870" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="44" y="45" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#1B57C8" letter-spacing="1.6">06   /   BRL-SWA</text>
+<text x="1156" y="45" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="400" text-anchor="end" fill="#50637B" letter-spacing="0">Small-MoE    /    Inference</text>
+<text x="42" y="98" font-family="Georgia, serif" font-size="42" font-weight="700" text-anchor="start" fill="#142842" letter-spacing="-0.85">Block recurrence with attention across depth</text>
+<path d="M727 139V690" fill="none" stroke="#CBD7E5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="44" y="159" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#1B57C8" letter-spacing="1.6">ACROSS SEQUENCE BLOCKS</text>
+<text x="758" y="159" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#00776D" letter-spacing="1.6">AT ONE TOKEN POSITION</text>
+<g aria-label="Augmented input">
+<text x="44" y="215" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#142842" letter-spacing="0">Input</text>
+<text x="44" y="243" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#50637B" letter-spacing="0">Per block</text>
+<text x="237" y="205" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#142842" letter-spacing="0">Block A</text>
+<rect x="156" y="219" width="53" height="32" rx="7" fill="#D6F2EB" stroke="none" stroke-width="1"/>
+<text x="183" y="242" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#00776D" letter-spacing="0">BOB</text>
+<text x="270" y="241" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#142842" letter-spacing="0">+ 256 tokens</text>
+<path d="M237.0 261.0 L237.0 283.0" fill="none" stroke="#50637B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M232.0 275.0 L237.0 283.0 242.0 275.0" fill="none" stroke="#50637B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="432" y="205" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#142842" letter-spacing="0">Block B</text>
+<rect x="351" y="219" width="53" height="32" rx="7" fill="#D6F2EB" stroke="none" stroke-width="1"/>
+<text x="378" y="242" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#00776D" letter-spacing="0">BOB</text>
+<text x="465" y="241" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#142842" letter-spacing="0">+ 256 tokens</text>
+<path d="M432.0 261.0 L432.0 283.0" fill="none" stroke="#50637B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M427.0 275.0 L432.0 283.0 437.0 275.0" fill="none" stroke="#50637B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="627" y="205" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#142842" letter-spacing="0">Block C</text>
+<rect x="546" y="219" width="53" height="32" rx="7" fill="#D6F2EB" stroke="none" stroke-width="1"/>
+<text x="573" y="242" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#00776D" letter-spacing="0">BOB</text>
+<text x="660" y="241" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#142842" letter-spacing="0">+ 256 tokens</text>
+<path d="M627.0 261.0 L627.0 283.0" fill="none" stroke="#50637B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M622.0 275.0 L627.0 283.0 632.0 275.0" fill="none" stroke="#50637B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="166" y="293" width="532" height="44" rx="10" fill="#E9EFF6" stroke="none" stroke-width="1"/>
+<text x="432" y="322" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#142842" letter-spacing="0">Token embedding  →  RMSNorm</text>
+</g>
+<g aria-label="Single-pass Prelude and Coda">
+<text x="44" y="392" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#142842" letter-spacing="0">Prelude</text>
+<text x="44" y="419" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#50637B" letter-spacing="0">2 layers</text>
+<rect x="166" y="366" width="532" height="60" rx="12" fill="#EFF5FF" stroke="#BCD2F7" stroke-width="2"/>
+<rect x="187" y="385" width="32" height="8" rx="3" fill="#1B57C8" stroke="none" stroke-width="1"/>
+<rect x="187" y="399" width="32" height="8" rx="3" fill="#739DEB" stroke="none" stroke-width="1"/>
+<rect x="645" y="385" width="32" height="8" rx="3" fill="#1B57C8" stroke="none" stroke-width="1"/>
+<rect x="645" y="399" width="32" height="8" rx="3" fill="#739DEB" stroke="none" stroke-width="1"/>
+<text x="432" y="404" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#142842" letter-spacing="0">One pass over the sequence</text>
+<text x="44" y="632" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#142842" letter-spacing="0">Coda</text>
+<text x="44" y="659" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#50637B" letter-spacing="0">2 layers</text>
+<rect x="166" y="606" width="532" height="60" rx="12" fill="#EFF5FF" stroke="#BCD2F7" stroke-width="2"/>
+<rect x="187" y="625" width="32" height="8" rx="3" fill="#1B57C8" stroke="none" stroke-width="1"/>
+<rect x="187" y="639" width="32" height="8" rx="3" fill="#739DEB" stroke="none" stroke-width="1"/>
+<rect x="645" y="625" width="32" height="8" rx="3" fill="#1B57C8" stroke="none" stroke-width="1"/>
+<rect x="645" y="639" width="32" height="8" rx="3" fill="#739DEB" stroke="none" stroke-width="1"/>
+<text x="432" y="644" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#142842" letter-spacing="0">One pass over the sequence</text>
+<path d="M432.0 342.0 L432.0 359.0" fill="none" stroke="#50637B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M427.7 352.0 L432.0 359.0 436.3 352.0" fill="none" stroke="#50637B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g aria-label="Shared Core and per-layer KV recurrence">
+<text x="44" y="495" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#1B57C8" letter-spacing="0">Core</text>
+<text x="44" y="524" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#50637B" letter-spacing="0">4 shared</text>
+<text x="44" y="548" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#50637B" letter-spacing="0">layers</text>
+<path d="M237.0 434.0 L237.0 457.0" fill="none" stroke="#1B57C8" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M231.4 448.0 L237.0 457.0 242.6 448.0" fill="none" stroke="#1B57C8" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="169" y="467" width="136" height="100" rx="15" fill="#DEEBFF" stroke="#96B8EF" stroke-width="2"/>
+<rect x="211" y="484" width="49" height="6" rx="3" fill="#1B57C8" stroke="none" stroke-width="1"/>
+<rect x="211" y="494" width="49" height="6" rx="3" fill="#1B57C8" stroke="none" stroke-width="1"/>
+<rect x="211" y="504" width="49" height="6" rx="3" fill="#1B57C8" stroke="none" stroke-width="1"/>
+<rect x="211" y="514" width="49" height="6" rx="3" fill="#1B57C8" stroke="none" stroke-width="1"/>
+<path d="M268 516h7q9 0 9 -9v-11q0 -9 -9 -9h-6" fill="none" stroke="#1B57C8" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M274 482l-6 5 6 5" fill="none" stroke="#1B57C8" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="237" y="551" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#1B57C8" letter-spacing="0">4 loops</text>
+<path d="M237.0 575.0 L237.0 597.0" fill="none" stroke="#1B57C8" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M231.4 588.0 L237.0 597.0 242.6 588.0" fill="none" stroke="#1B57C8" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="334.5" y="507" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#BA4C1B" letter-spacing="0">KV</text>
+<path d="M314.0 522.0 L355.0 522.0" fill="none" stroke="#BA4C1B" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M345.0 528.2 L355.0 522.0 345.0 515.8" fill="none" stroke="#BA4C1B" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M432.0 434.0 L432.0 457.0" fill="none" stroke="#1B57C8" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M426.4 448.0 L432.0 457.0 437.6 448.0" fill="none" stroke="#1B57C8" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="364" y="467" width="136" height="100" rx="15" fill="#DEEBFF" stroke="#96B8EF" stroke-width="2"/>
+<rect x="406" y="484" width="49" height="6" rx="3" fill="#1B57C8" stroke="none" stroke-width="1"/>
+<rect x="406" y="494" width="49" height="6" rx="3" fill="#1B57C8" stroke="none" stroke-width="1"/>
+<rect x="406" y="504" width="49" height="6" rx="3" fill="#1B57C8" stroke="none" stroke-width="1"/>
+<rect x="406" y="514" width="49" height="6" rx="3" fill="#1B57C8" stroke="none" stroke-width="1"/>
+<path d="M463 516h7q9 0 9 -9v-11q0 -9 -9 -9h-6" fill="none" stroke="#1B57C8" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M469 482l-6 5 6 5" fill="none" stroke="#1B57C8" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="432" y="551" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#1B57C8" letter-spacing="0">4 loops</text>
+<path d="M432.0 575.0 L432.0 597.0" fill="none" stroke="#1B57C8" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M426.4 588.0 L432.0 597.0 437.6 588.0" fill="none" stroke="#1B57C8" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="529.5" y="507" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#BA4C1B" letter-spacing="0">KV</text>
+<path d="M509.0 522.0 L550.0 522.0" fill="none" stroke="#BA4C1B" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M540.0 528.2 L550.0 522.0 540.0 515.8" fill="none" stroke="#BA4C1B" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M627.0 434.0 L627.0 457.0" fill="none" stroke="#1B57C8" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M621.4 448.0 L627.0 457.0 632.6 448.0" fill="none" stroke="#1B57C8" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="559" y="467" width="136" height="100" rx="15" fill="#DEEBFF" stroke="#96B8EF" stroke-width="2"/>
+<rect x="601" y="484" width="49" height="6" rx="3" fill="#1B57C8" stroke="none" stroke-width="1"/>
+<rect x="601" y="494" width="49" height="6" rx="3" fill="#1B57C8" stroke="none" stroke-width="1"/>
+<rect x="601" y="504" width="49" height="6" rx="3" fill="#1B57C8" stroke="none" stroke-width="1"/>
+<rect x="601" y="514" width="49" height="6" rx="3" fill="#1B57C8" stroke="none" stroke-width="1"/>
+<path d="M658 516h7q9 0 9 -9v-11q0 -9 -9 -9h-6" fill="none" stroke="#1B57C8" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M664 482l-6 5 6 5" fill="none" stroke="#1B57C8" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="627" y="551" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#1B57C8" letter-spacing="0">4 loops</text>
+<path d="M627.0 575.0 L627.0 597.0" fill="none" stroke="#1B57C8" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M621.4 588.0 L627.0 597.0 632.6 588.0" fill="none" stroke="#1B57C8" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g aria-label="DepthMix over the state of one token">
+<text x="960" y="205" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#142842" letter-spacing="0">Block attention residuals</text>
+<text x="804" y="252" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">Embedding</text>
+<text x="959" y="252" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">Depth blocks</text>
+<text x="1112" y="252" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">Live sum</text>
+<rect x="772" y="268" width="64" height="40" rx="9" fill="#D6F2EB" stroke="#79C4B8" stroke-width="1.5"/>
+<text x="804" y="295" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#00776D" letter-spacing="0">b₀</text>
+<rect x="878" y="268" width="48" height="40" rx="9" fill="#D6F2EB" stroke="#79C4B8" stroke-width="1.5"/>
+<text x="902" y="295" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#00776D" letter-spacing="0">b₁</text>
+<rect x="935" y="268" width="48" height="40" rx="9" fill="#D6F2EB" stroke="#79C4B8" stroke-width="1.5"/>
+<text x="959" y="295" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#00776D" letter-spacing="0">…</text>
+<rect x="992" y="268" width="48" height="40" rx="9" fill="#D6F2EB" stroke="#79C4B8" stroke-width="1.5"/>
+<text x="1016" y="295" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#00776D" letter-spacing="0">bᵣ</text>
+<rect x="1080" y="268" width="64" height="40" rx="9" fill="#FFFFFF" stroke="#00776D" stroke-width="2"/>
+<text x="1112" y="295" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#00776D" letter-spacing="0">c</text>
+<path d="M804.0 316.0 L890.8 357.0" fill="none" stroke="#00776D" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M881.4 358.1 L890.8 357.0 885.7 349.1" fill="none" stroke="#00776D" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M902.0 316.0 L933.9 357.0" fill="none" stroke="#00776D" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M925.1 353.7 L933.9 357.0 932.9 347.6" fill="none" stroke="#00776D" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M959.0 316.0 L959.0 357.0" fill="none" stroke="#00776D" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M954.0 349.0 L959.0 357.0 964.0 349.0" fill="none" stroke="#00776D" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1016.0 316.0 L984.1 357.0" fill="none" stroke="#00776D" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M985.1 347.6 L984.1 357.0 992.9 353.7" fill="none" stroke="#00776D" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1112.0 316.0 L1026.3 357.0" fill="none" stroke="#00776D" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1031.4 349.1 L1026.3 357.0 1035.7 358.0" fill="none" stroke="#00776D" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="858" y="366" width="202" height="51" rx="12" fill="#00776D" stroke="none" stroke-width="1"/>
+<text x="959" y="399" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#FFFFFF" letter-spacing="0">DepthMix</text>
+<text x="959" y="451" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#142842" letter-spacing="0">A learned query weights the normalized</text>
+<text x="959" y="478" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#142842" letter-spacing="0">sources for this token.</text>
+</g>
+<g aria-label="Core sublayers">
+<path d="M758 503H1156" fill="none" stroke="#CBD7E5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="758" y="541" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#1B57C8" letter-spacing="1.6">INSIDE A CORE LAYER</text>
+<text x="773" y="586" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">1</text>
+<text x="857" y="587" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#00776D" letter-spacing="0">DepthMix</text>
+<path d="M920.0 580.0 L963.0 580.0" fill="none" stroke="#00776D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M954.0 585.6 L963.0 580.0 954.0 574.4" fill="none" stroke="#00776D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="978" y="559" width="178" height="42" rx="10" fill="#E9EFF6" stroke="none" stroke-width="1"/>
+<text x="1067" y="587" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#142842" letter-spacing="0">Gated SWA</text>
+<text x="1067" y="624" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#50637B" letter-spacing="0">Sigmoid output gate</text>
+<text x="773" y="664" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">2</text>
+<text x="857" y="665" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#00776D" letter-spacing="0">DepthMix</text>
+<path d="M920.0 658.0 L963.0 658.0" fill="none" stroke="#00776D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M954.0 663.6 L963.0 658.0 954.0 652.4" fill="none" stroke="#00776D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="978" y="637" width="178" height="42" rx="10" fill="#E9EFF6" stroke="none" stroke-width="1"/>
+<text x="1067" y="665" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#142842" letter-spacing="0">SwiGLU MoE</text>
+<text x="1067" y="702" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#50637B" letter-spacing="0">Top 2 of 16 + 1 shared</text>
+</g>
+<path d="M432 669V687Q432 702 417 702H276Q261 702 261 717V721" fill="none" stroke="#1B57C8" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M261.0 721.0 L261.0 740.0" fill="none" stroke="#1B57C8" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M255.4 731.0 L261.0 740.0 266.6 731.0" fill="none" stroke="#1B57C8" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<g aria-label="Readout">
+<text x="44" y="772" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#142842" letter-spacing="0">Readout</text>
+<text x="261" y="772" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#00776D" letter-spacing="0">Output DepthMix</text>
+<text x="551" y="772" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#142842" letter-spacing="0">Strip BOB and padding</text>
+<text x="840" y="772" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#142842" letter-spacing="0">RMSNorm</text>
+<text x="1065" y="772" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#142842" letter-spacing="0">Untied LM head</text>
+<path d="M366.0 765.0 L412.0 765.0" fill="none" stroke="#50637B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M403.0 770.6 L412.0 765.0 403.0 759.4" fill="none" stroke="#50637B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M690.0 765.0 L755.0 765.0" fill="none" stroke="#50637B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M746.0 770.6 L755.0 765.0 746.0 759.4" fill="none" stroke="#50637B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M913.0 765.0 L961.0 765.0" fill="none" stroke="#50637B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M952.0 770.6 L961.0 765.0 952.0 759.4" fill="none" stroke="#50637B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M44 797H1156" fill="none" stroke="#CBD7E5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="44" y="841" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" text-anchor="start" fill="#BA4C1B" letter-spacing="0">KV</text>
+<text x="86" y="841" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#142842" letter-spacing="0">Only the last loop updates the cache. Each core layer retains its last W − 1 KV pairs.</text>
+</g>
+</svg>

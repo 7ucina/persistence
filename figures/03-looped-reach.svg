@@ -1,0 +1,161 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" xmlns="http://www.w3.org/2000/svg" xml:space="preserve" role="img" aria-labelledby="fig3title fig3desc">
+<title id="fig3title">Each pass extends reach by four positions</title><desc id="fig3desc">All 13 positions run through the same pair of layers three times. The leading edge of the signal from 0 reaches 4, then 8, then 12. Each pass adds four more positions.</desc>
+<rect x="0" y="0" width="1200" height="720" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="44" y="45" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#1B57C8" letter-spacing="1.6">03   /   LOOPED SWA</text>
+<text x="1156" y="45" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="400" text-anchor="end" fill="#50637B" letter-spacing="0">W = 3    N = 2    L = 3</text>
+<text x="42" y="98" font-family="Georgia, serif" font-size="42" font-weight="700" text-anchor="start" fill="#142842" letter-spacing="-0.85">Each pass extends reach by four positions</text>
+<rect x="43" y="400" width="1114" height="120" rx="15" fill="#F5F8FC" stroke="none" stroke-width="1"/>
+<text x="62" y="468" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#142842" letter-spacing="0">Pass 1</text>
+<text x="174" y="434" font-family="Menlo, Consolas, monospace" font-size="17" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">S2</text>
+<text x="174" y="498" font-family="Menlo, Consolas, monospace" font-size="17" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">S1</text>
+<rect x="43" y="262" width="1114" height="120" rx="15" fill="#F5F8FC" stroke="none" stroke-width="1"/>
+<text x="62" y="330" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#142842" letter-spacing="0">Pass 2</text>
+<text x="174" y="296" font-family="Menlo, Consolas, monospace" font-size="17" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">S2</text>
+<text x="174" y="360" font-family="Menlo, Consolas, monospace" font-size="17" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">S1</text>
+<rect x="43" y="124" width="1114" height="120" rx="15" fill="#F5F8FC" stroke="none" stroke-width="1"/>
+<text x="62" y="192" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#142842" letter-spacing="0">Pass 3</text>
+<text x="174" y="158" font-family="Menlo, Consolas, monospace" font-size="17" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">S2</text>
+<text x="174" y="222" font-family="Menlo, Consolas, monospace" font-size="17" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">S1</text>
+<path d="M252.5 555.3 L354.9 504.1" fill="none" stroke="#1B57C8" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M348.1 515.1 L354.9 504.1 342.0 502.9" fill="none" stroke="#1B57C8" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M401.0 482.5 L502.2 438.7" fill="none" stroke="#1B57C8" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M494.8 449.3 L502.2 438.7 489.4 436.8" fill="none" stroke="#1B57C8" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M548.5 417.3 L650.9 366.1" fill="none" stroke="#1B57C8" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M644.1 377.1 L650.9 366.1 638.0 364.9" fill="none" stroke="#1B57C8" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M697.0 344.5 L798.2 300.7" fill="none" stroke="#1B57C8" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M790.8 311.3 L798.2 300.7 785.4 298.8" fill="none" stroke="#1B57C8" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M844.5 279.3 L946.9 228.1" fill="none" stroke="#1B57C8" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M940.1 239.1 L946.9 228.1 934.0 226.9" fill="none" stroke="#1B57C8" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M993.0 206.5 L1094.2 162.7" fill="none" stroke="#1B57C8" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1086.8 173.3 L1094.2 162.7 1081.4 160.8" fill="none" stroke="#1B57C8" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/>
+<g aria-label="Output after 0 layers">
+<circle cx="231" cy="566" r="20" fill="#1B57C8" stroke="#1B57C8" stroke-width="1.8"/>
+<text x="231" y="572.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#FFFFFF" letter-spacing="0">0</text>
+<circle cx="305" cy="566" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="305" y="572.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">1</text>
+<circle cx="379" cy="566" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="379" y="572.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">2</text>
+<circle cx="453" cy="566" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="453" y="572.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">3</text>
+<circle cx="527" cy="566" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="527" y="572.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">4</text>
+<circle cx="601" cy="566" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="601" y="572.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">5</text>
+<circle cx="675" cy="566" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="675" y="572.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">6</text>
+<circle cx="749" cy="566" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="749" y="572.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">7</text>
+<circle cx="823" cy="566" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="823" y="572.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">8</text>
+<circle cx="897" cy="566" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="897" y="572.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">9</text>
+<circle cx="971" cy="566" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="971" y="572.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">10</text>
+<circle cx="1045" cy="566" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="1045" y="572.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">11</text>
+<circle cx="1119" cy="566" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="1119" y="572.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">12</text>
+</g>
+<g aria-label="Output after 1 layers">
+<circle cx="231" cy="492" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="305" cy="492" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="379" cy="492" r="20" fill="#1B57C8" stroke="#1B57C8" stroke-width="1.8"/>
+<text x="379" y="498.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#FFFFFF" letter-spacing="0">2</text>
+<circle cx="453" cy="492" r="13" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<circle cx="527" cy="492" r="13" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<circle cx="601" cy="492" r="13" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<circle cx="675" cy="492" r="13" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<circle cx="749" cy="492" r="13" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<circle cx="823" cy="492" r="13" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<circle cx="897" cy="492" r="13" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<circle cx="971" cy="492" r="13" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<circle cx="1045" cy="492" r="13" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<circle cx="1119" cy="492" r="13" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+</g>
+<g aria-label="Output after 2 layers">
+<circle cx="231" cy="428" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="305" cy="428" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="379" cy="428" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="453" cy="428" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="527" cy="428" r="20" fill="#1B57C8" stroke="#1B57C8" stroke-width="1.8"/>
+<text x="527" y="434.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#FFFFFF" letter-spacing="0">4</text>
+<circle cx="601" cy="428" r="13" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<circle cx="675" cy="428" r="13" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<circle cx="749" cy="428" r="13" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<circle cx="823" cy="428" r="13" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<circle cx="897" cy="428" r="13" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<circle cx="971" cy="428" r="13" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<circle cx="1045" cy="428" r="13" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<circle cx="1119" cy="428" r="13" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+</g>
+<g aria-label="Output after 3 layers">
+<circle cx="231" cy="354" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="305" cy="354" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="379" cy="354" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="453" cy="354" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="527" cy="354" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="601" cy="354" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="675" cy="354" r="20" fill="#1B57C8" stroke="#1B57C8" stroke-width="1.8"/>
+<text x="675" y="360.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#FFFFFF" letter-spacing="0">6</text>
+<circle cx="749" cy="354" r="13" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<circle cx="823" cy="354" r="13" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<circle cx="897" cy="354" r="13" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<circle cx="971" cy="354" r="13" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<circle cx="1045" cy="354" r="13" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<circle cx="1119" cy="354" r="13" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+</g>
+<g aria-label="Output after 4 layers">
+<circle cx="231" cy="290" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="305" cy="290" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="379" cy="290" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="453" cy="290" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="527" cy="290" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="601" cy="290" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="675" cy="290" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="749" cy="290" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="823" cy="290" r="20" fill="#1B57C8" stroke="#1B57C8" stroke-width="1.8"/>
+<text x="823" y="296.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#FFFFFF" letter-spacing="0">8</text>
+<circle cx="897" cy="290" r="13" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<circle cx="971" cy="290" r="13" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<circle cx="1045" cy="290" r="13" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<circle cx="1119" cy="290" r="13" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+</g>
+<g aria-label="Output after 5 layers">
+<circle cx="231" cy="216" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="305" cy="216" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="379" cy="216" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="453" cy="216" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="527" cy="216" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="601" cy="216" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="675" cy="216" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="749" cy="216" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="823" cy="216" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="897" cy="216" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="971" cy="216" r="20" fill="#1B57C8" stroke="#1B57C8" stroke-width="1.8"/>
+<text x="971" y="222.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#FFFFFF" letter-spacing="0">10</text>
+<circle cx="1045" cy="216" r="13" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<circle cx="1119" cy="216" r="13" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+</g>
+<g aria-label="Output after 6 layers">
+<circle cx="231" cy="152" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="305" cy="152" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="379" cy="152" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="453" cy="152" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="527" cy="152" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="601" cy="152" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="675" cy="152" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="749" cy="152" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="823" cy="152" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="897" cy="152" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="971" cy="152" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="1045" cy="152" r="13" fill="#DEEBFF" stroke="#9BBDF8" stroke-width="1.8"/>
+<circle cx="1119" cy="152" r="20" fill="#1B57C8" stroke="#1B57C8" stroke-width="1.8"/>
+<text x="1119" y="158.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#FFFFFF" letter-spacing="0">12</text>
+</g>
+<text x="62" y="574" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#142842" letter-spacing="0">Input</text>
+<path d="M44 609H1156" fill="none" stroke="#CBD7E5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="44" y="653" font-family="Menlo, Consolas, monospace" font-size="24" font-weight="700" text-anchor="start" fill="#1B57C8" letter-spacing="0">reachL = L × reachS = 12</text>
+<text x="44" y="690" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#50637B" letter-spacing="0">S1 and S2 are the two shared layers.</text>
+<text x="1156" y="653" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="end" fill="#142842" letter-spacing="0">All 13 tokens run on every pass.</text>
+<text x="1156" y="690" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#50637B" letter-spacing="0">Blue marks where token 0 can have an effect.</text>
+</svg>

@@ -1,0 +1,157 @@
+<svg width="1200" height="850" viewBox="0 0 1200 850" xmlns="http://www.w3.org/2000/svg" xml:space="preserve" role="img" aria-labelledby="fig4title fig4desc">
+<title id="fig4title">How a signal crosses block boundaries</title><desc id="fig4desc">Follow the first position at the output of SWA 2 in the first pass of each block. In block A, the signal at 0 reaches 2 at SWA 1 in pass 2. The cached key and value at 2 let SWA 2 in block B read it at 4 in pass 1. The same two hops repeat from 4 to 6 to 8. The diagram only traces the SWA 2 cache.</desc>
+<rect x="0" y="0" width="1200" height="850" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="44" y="45" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#1B57C8" letter-spacing="1.6">04   /   BLOCK RECURRENT SWA</text>
+<text x="1156" y="45" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="400" text-anchor="end" fill="#50637B" letter-spacing="0">W = 3    N = 2    B = 4    L = 2</text>
+<text x="42" y="98" font-family="Georgia, serif" font-size="42" font-weight="700" text-anchor="start" fill="#142842" letter-spacing="-0.85">How a signal crosses block boundaries</text>
+<path d="M165.0 161.0 L225.0 161.0" fill="none" stroke="#1B57C8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M214.0 167.8 L225.0 161.0 214.0 154.2" fill="none" stroke="#1B57C8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="244" y="169" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#1B57C8" letter-spacing="0">Within a block</text>
+<path d="M165.0 237.0 L225.0 237.0" fill="none" stroke="#BA4C1B" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M214.0 243.8 L225.0 237.0 214.0 230.2" fill="none" stroke="#BA4C1B" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="244" y="245" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#BA4C1B" letter-spacing="0">Across a boundary</text>
+<text x="244" y="201" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#50637B" letter-spacing="0">SWA 1 moves the signal two positions.</text>
+<text x="244" y="277" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#50637B" letter-spacing="0">SWA 2 reads keys and values from the last pass.</text>
+<text x="46" y="220" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#50637B" letter-spacing="0">SWA 2</text>
+<text x="46" y="280" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#50637B" letter-spacing="0">SWA 1</text>
+<text x="46" y="378" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#50637B" letter-spacing="0">SWA 2</text>
+<text x="46" y="438" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#50637B" letter-spacing="0">SWA 1</text>
+<text x="46" y="536" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#50637B" letter-spacing="0">SWA 2</text>
+<text x="46" y="596" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#50637B" letter-spacing="0">SWA 1</text>
+<text x="46" y="694" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#50637B" letter-spacing="0">SWA 2</text>
+<text x="46" y="754" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#50637B" letter-spacing="0">SWA 1</text>
+<g aria-label="Block A">
+<rect x="164" y="452" width="302" height="170" rx="16" fill="#F4F7FC" stroke="none" stroke-width="1"/>
+<rect x="164" y="654" width="302" height="170" rx="16" fill="#EBF2FF" stroke="none" stroke-width="1"/>
+<text x="315" y="484" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#142842" letter-spacing="0">Block A  ·  Pass 2</text>
+<text x="315" y="803" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#142842" letter-spacing="0">Block A  ·  Pass 1</text>
+<rect x="320" y="561" width="134" height="56" rx="28" fill="#FFE9D9" stroke="none" stroke-width="1"/>
+<circle cx="207" cy="529" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="207" y="535.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">0</text>
+<circle cx="207" cy="589" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="207" y="595.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">0</text>
+<circle cx="207" cy="687" r="20" fill="#1B57C8" stroke="#1B57C8" stroke-width="1.8"/>
+<text x="207" y="693.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#FFFFFF" letter-spacing="0">0</text>
+<circle cx="207" cy="747" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="207" y="753.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">0</text>
+<circle cx="279" cy="529" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="279" y="535.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">1</text>
+<circle cx="279" cy="589" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="279" y="595.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">1</text>
+<circle cx="279" cy="687" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="279" y="693.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">1</text>
+<circle cx="279" cy="747" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="279" y="753.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">1</text>
+<circle cx="351" cy="529" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="351" y="535.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">2</text>
+<circle cx="351" cy="589" r="20" fill="#BA4C1B" stroke="#BA4C1B" stroke-width="1.8"/>
+<text x="351" y="595.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#FFFFFF" letter-spacing="0">2</text>
+<circle cx="351" cy="687" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="351" y="693.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">2</text>
+<circle cx="351" cy="747" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="351" y="753.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">2</text>
+<circle cx="423" cy="529" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="423" y="535.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">3</text>
+<circle cx="423" cy="589" r="20" fill="#FFE9D9" stroke="#EFB997" stroke-width="1.8"/>
+<text x="423" y="595.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#BA4C1B" letter-spacing="0">3</text>
+<circle cx="423" cy="687" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="423" y="693.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">3</text>
+<circle cx="423" cy="747" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="423" y="753.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">3</text>
+<path d="M228.5 672.4 L328.7 604.2" fill="none" stroke="#1B57C8" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M322.9 617.1 L328.7 604.2 314.6 604.8" fill="none" stroke="#1B57C8" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g aria-label="Block B">
+<rect x="512" y="294" width="302" height="170" rx="16" fill="#F4F7FC" stroke="none" stroke-width="1"/>
+<rect x="512" y="496" width="302" height="170" rx="16" fill="#EBF2FF" stroke="none" stroke-width="1"/>
+<text x="663" y="326" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#142842" letter-spacing="0">Block B  ·  Pass 2</text>
+<text x="663" y="645" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#142842" letter-spacing="0">Block B  ·  Pass 1</text>
+<rect x="668" y="403" width="134" height="56" rx="28" fill="#FFE9D9" stroke="none" stroke-width="1"/>
+<circle cx="555" cy="371" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="555" y="377.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">4</text>
+<circle cx="555" cy="431" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="555" y="437.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">4</text>
+<circle cx="555" cy="529" r="20" fill="#1B57C8" stroke="#1B57C8" stroke-width="1.8"/>
+<text x="555" y="535.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#FFFFFF" letter-spacing="0">4</text>
+<circle cx="555" cy="589" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="555" y="595.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">4</text>
+<circle cx="627" cy="371" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="627" y="377.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">5</text>
+<circle cx="627" cy="431" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="627" y="437.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">5</text>
+<circle cx="627" cy="529" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="627" y="535.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">5</text>
+<circle cx="627" cy="589" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="627" y="595.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">5</text>
+<circle cx="699" cy="371" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="699" y="377.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">6</text>
+<circle cx="699" cy="431" r="20" fill="#BA4C1B" stroke="#BA4C1B" stroke-width="1.8"/>
+<text x="699" y="437.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#FFFFFF" letter-spacing="0">6</text>
+<circle cx="699" cy="529" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="699" y="535.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">6</text>
+<circle cx="699" cy="589" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="699" y="595.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">6</text>
+<circle cx="771" cy="371" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="771" y="377.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">7</text>
+<circle cx="771" cy="431" r="20" fill="#FFE9D9" stroke="#EFB997" stroke-width="1.8"/>
+<text x="771" y="437.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#BA4C1B" letter-spacing="0">7</text>
+<circle cx="771" cy="529" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="771" y="535.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">7</text>
+<circle cx="771" cy="589" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="771" y="595.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">7</text>
+<path d="M576.5 514.4 L676.7 446.2" fill="none" stroke="#1B57C8" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M670.9 459.1 L676.7 446.2 662.6 446.8" fill="none" stroke="#1B57C8" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g aria-label="Block C">
+<rect x="860" y="136" width="302" height="170" rx="16" fill="#F4F7FC" stroke="none" stroke-width="1"/>
+<rect x="860" y="338" width="302" height="170" rx="16" fill="#EBF2FF" stroke="none" stroke-width="1"/>
+<text x="1011" y="168" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#142842" letter-spacing="0">Block C  ·  Pass 2</text>
+<text x="1011" y="487" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#142842" letter-spacing="0">Block C  ·  Pass 1</text>
+<rect x="1016" y="245" width="134" height="56" rx="28" fill="#FFE9D9" stroke="none" stroke-width="1"/>
+<circle cx="903" cy="213" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="903" y="219.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">8</text>
+<circle cx="903" cy="273" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="903" y="279.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">8</text>
+<circle cx="903" cy="371" r="20" fill="#1B57C8" stroke="#1B57C8" stroke-width="1.8"/>
+<text x="903" y="377.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#FFFFFF" letter-spacing="0">8</text>
+<circle cx="903" cy="431" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="903" y="437.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">8</text>
+<circle cx="975" cy="213" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="975" y="219.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">9</text>
+<circle cx="975" cy="273" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="975" y="279.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">9</text>
+<circle cx="975" cy="371" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="975" y="377.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">9</text>
+<circle cx="975" cy="431" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="975" y="437.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">9</text>
+<circle cx="1047" cy="213" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="1047" y="219.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">10</text>
+<circle cx="1047" cy="273" r="20" fill="#BA4C1B" stroke="#BA4C1B" stroke-width="1.8"/>
+<text x="1047" y="279.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#FFFFFF" letter-spacing="0">10</text>
+<circle cx="1047" cy="371" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="1047" y="377.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">10</text>
+<circle cx="1047" cy="431" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="1047" y="437.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">10</text>
+<circle cx="1119" cy="213" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="1119" y="219.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">11</text>
+<circle cx="1119" cy="273" r="20" fill="#FFE9D9" stroke="#EFB997" stroke-width="1.8"/>
+<text x="1119" y="279.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#BA4C1B" letter-spacing="0">11</text>
+<circle cx="1119" cy="371" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="1119" y="377.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">11</text>
+<circle cx="1119" cy="431" r="20" fill="#E9EFF6" stroke="none" stroke-width="1.8"/>
+<text x="1119" y="437.12" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#50637B" letter-spacing="0">11</text>
+<path d="M924.5 356.4 L1024.7 288.2" fill="none" stroke="#1B57C8" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1018.9 301.1 L1024.7 288.2 1010.6 288.8" fill="none" stroke="#1B57C8" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<path d="M372 574 Q431 535 503 532" fill="none" stroke="#BA4C1B" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M503.0 532.0 L528.0 530.0" fill="none" stroke="#BA4C1B" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M516.6 538.4 L528.0 530.0 515.4 523.5" fill="none" stroke="#BA4C1B" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M720 416 Q779 377 851 374" fill="none" stroke="#BA4C1B" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M851.0 374.0 L876.0 372.0" fill="none" stroke="#BA4C1B" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M864.6 380.4 L876.0 372.0 863.4 365.5" fill="none" stroke="#BA4C1B" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1070.4 264.2 L1140.0 238.0" fill="none" stroke="#BA4C1B" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1132.1 248.3 L1140.0 238.0 1127.3 235.5" fill="none" stroke="#BA4C1B" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="565" y="718" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#142842" letter-spacing="0">The signal reaches the same position in each</text>
+<text x="565" y="750" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#142842" letter-spacing="0">block, first at 0, then at 4, then at 8.</text>
+<text x="565" y="804" font-family="Menlo, Consolas, monospace" font-size="26" font-weight="700" text-anchor="start" fill="#1B57C8" letter-spacing="0">(L − 1) × reachS = 4 = B</text>
+</svg>

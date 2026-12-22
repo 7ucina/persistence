@@ -1,0 +1,101 @@
+<svg width="1200" height="610" viewBox="0 0 1200 610" xmlns="http://www.w3.org/2000/svg" xml:space="preserve" role="img" aria-labelledby="fig2title fig2desc">
+<title id="fig2title">Every pass reuses the same stack</title><desc id="fig2desc">The token embedding enters the shared SWA stack. A single RMSNorm normalizes the stack output. The same normalized vector feeds the logit projection and returns to the addition node, where it is added to the original embedding for the next pass.</desc>
+<rect x="0" y="0" width="1200" height="610" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text x="44" y="45" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start" fill="#1B57C8" letter-spacing="1.6">02   /   LOOPED SWA</text>
+<text x="1156" y="45" font-family="Menlo, Consolas, monospace" font-size="19" font-weight="400" text-anchor="end" fill="#50637B" letter-spacing="0">W = 3    N = 2</text>
+<text x="42" y="98" font-family="Georgia, serif" font-size="42" font-weight="700" text-anchor="start" fill="#142842" letter-spacing="-0.85">Every pass reuses the same stack</text>
+<text x="108" y="184" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#00776D" letter-spacing="1.6">EMBEDDING</text>
+<rect x="57" y="216" width="12" height="68" rx="4" fill="#D6F2EB" stroke="none" stroke-width="1"/>
+<rect x="57" y="256" width="12" height="28" rx="4" fill="#00776D" stroke="none" stroke-width="1"/>
+<rect x="75" y="216" width="12" height="68" rx="4" fill="#D6F2EB" stroke="none" stroke-width="1"/>
+<rect x="75" y="235" width="12" height="49" rx="4" fill="#00776D" stroke="none" stroke-width="1"/>
+<rect x="93" y="216" width="12" height="68" rx="4" fill="#D6F2EB" stroke="none" stroke-width="1"/>
+<rect x="93" y="265" width="12" height="19" rx="4" fill="#00776D" stroke="none" stroke-width="1"/>
+<rect x="111" y="216" width="12" height="68" rx="4" fill="#D6F2EB" stroke="none" stroke-width="1"/>
+<rect x="111" y="243" width="12" height="41" rx="4" fill="#00776D" stroke="none" stroke-width="1"/>
+<rect x="129" y="216" width="12" height="68" rx="4" fill="#D6F2EB" stroke="none" stroke-width="1"/>
+<rect x="129" y="226" width="12" height="58" rx="4" fill="#00776D" stroke="none" stroke-width="1"/>
+<rect x="147" y="216" width="12" height="68" rx="4" fill="#D6F2EB" stroke="none" stroke-width="1"/>
+<rect x="147" y="252" width="12" height="32" rx="4" fill="#00776D" stroke="none" stroke-width="1"/>
+<text x="108" y="324" font-family="Georgia, serif" font-size="29" font-weight="700" text-anchor="middle" fill="#00776D" letter-spacing="0">e</text>
+<path d="M172.0 250.0 L203.0 250.0" fill="none" stroke="#00776D" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M193.0 256.2 L203.0 250.0 193.0 243.8" fill="none" stroke="#00776D" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="241" cy="250" r="27" fill="#FFFFFF" stroke="#142842" stroke-width="3"/>
+<path d="M229 250h24M241 238v24" fill="none" stroke="#142842" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M279.0 250.0 L314.0 250.0" fill="none" stroke="#142842" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M304.0 256.2 L314.0 250.0 304.0 243.8" fill="none" stroke="#142842" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="325" y="150" width="290" height="200" rx="19" fill="#EFF5FF" stroke="#BDD3F9" stroke-width="2"/>
+<text x="470" y="184" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#1B57C8" letter-spacing="1.6">SHARED WEIGHTS</text>
+<g aria-label="SWA layer 1">
+<path d="M356 278L356 222" fill="none" stroke="#94B6EC" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M356 278L393 222" fill="none" stroke="#94B6EC" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M356 278L430 222" fill="none" stroke="#1B57C8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M393 278L393 222" fill="none" stroke="#94B6EC" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M393 278L430 222" fill="none" stroke="#94B6EC" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M430 278L430 222" fill="none" stroke="#94B6EC" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="356" cy="278" r="9" fill="#1B57C8" stroke="none" stroke-width="1"/>
+<circle cx="356" cy="222" r="9" fill="#92B6F1" stroke="none" stroke-width="1"/>
+<circle cx="393" cy="278" r="9" fill="#92B6F1" stroke="none" stroke-width="1"/>
+<circle cx="393" cy="222" r="9" fill="#92B6F1" stroke="none" stroke-width="1"/>
+<circle cx="430" cy="278" r="9" fill="#92B6F1" stroke="none" stroke-width="1"/>
+<circle cx="430" cy="222" r="9" fill="#1B57C8" stroke="none" stroke-width="1"/>
+<text x="393" y="321" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#142842" letter-spacing="0">SWA 1</text>
+</g>
+<g aria-label="SWA layer 2">
+<path d="M510 278L510 222" fill="none" stroke="#94B6EC" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M510 278L547 222" fill="none" stroke="#94B6EC" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M510 278L584 222" fill="none" stroke="#1B57C8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M547 278L547 222" fill="none" stroke="#94B6EC" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M547 278L584 222" fill="none" stroke="#94B6EC" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M584 278L584 222" fill="none" stroke="#94B6EC" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="510" cy="278" r="9" fill="#1B57C8" stroke="none" stroke-width="1"/>
+<circle cx="510" cy="222" r="9" fill="#92B6F1" stroke="none" stroke-width="1"/>
+<circle cx="547" cy="278" r="9" fill="#92B6F1" stroke="none" stroke-width="1"/>
+<circle cx="547" cy="222" r="9" fill="#92B6F1" stroke="none" stroke-width="1"/>
+<circle cx="584" cy="278" r="9" fill="#92B6F1" stroke="none" stroke-width="1"/>
+<circle cx="584" cy="222" r="9" fill="#1B57C8" stroke="none" stroke-width="1"/>
+<text x="547" y="321" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#142842" letter-spacing="0">SWA 2</text>
+</g>
+<path d="M450.0 250.0 L490.0 250.0" fill="none" stroke="#1B57C8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M480.0 256.2 L490.0 250.0 480.0 243.8" fill="none" stroke="#1B57C8" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M626.0 250.0 L660.0 250.0" fill="none" stroke="#142842" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M650.0 256.2 L660.0 250.0 650.0 243.8" fill="none" stroke="#142842" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<g aria-label="Normalize before branching">
+<rect x="671" y="207" width="155" height="86" rx="14" fill="#DEEBFF" stroke="#99B9EF" stroke-width="2"/>
+<text x="748.5" y="258" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#1B57C8" letter-spacing="0">RMSNorm</text>
+<path d="M826 250H866" fill="none" stroke="#1B57C8" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M866.0 250.0 L900.0 250.0" fill="none" stroke="#1B57C8" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M890.0 256.2 L900.0 250.0 890.0 243.8" fill="none" stroke="#1B57C8" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M866 250V379Q866 409 836 409H271Q241 409 241 379V324" fill="none" stroke="#1B57C8" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M241.0 324.0 L241.0 289.0" fill="none" stroke="#1B57C8" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M247.8 300.0 L241.0 289.0 234.2 300.0" fill="none" stroke="#1B57C8" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="866" cy="250" r="9" fill="#1B57C8" stroke="none" stroke-width="1"/>
+<text x="553" y="392" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#1B57C8" letter-spacing="0">Normalized output for the next pass</text>
+</g>
+<g aria-label="Logit projection">
+<rect x="912" y="207" width="144" height="86" rx="14" fill="#F4F7FC" stroke="#CBD7E5" stroke-width="2"/>
+<text x="984" y="243" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#142842" letter-spacing="0">Logit</text>
+<text x="984" y="270" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#142842" letter-spacing="0">projection</text>
+<path d="M1067.0 250.0 L1094.0 250.0" fill="none" stroke="#142842" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1085.0 255.6 L1094.0 250.0 1085.0 244.4" fill="none" stroke="#142842" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1134" y="184" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" text-anchor="middle" fill="#142842" letter-spacing="1.6">LOGITS</text>
+<rect x="1105" y="216" width="7" height="68" rx="3" fill="#E9EFF6" stroke="none" stroke-width="1"/>
+<rect x="1105" y="233" width="7" height="51" rx="3" fill="#142842" stroke="none" stroke-width="1"/>
+<rect x="1115" y="216" width="7" height="68" rx="3" fill="#E9EFF6" stroke="none" stroke-width="1"/>
+<rect x="1115" y="260" width="7" height="24" rx="3" fill="#142842" stroke="none" stroke-width="1"/>
+<rect x="1125" y="216" width="7" height="68" rx="3" fill="#E9EFF6" stroke="none" stroke-width="1"/>
+<rect x="1125" y="248" width="7" height="36" rx="3" fill="#142842" stroke="none" stroke-width="1"/>
+<rect x="1135" y="216" width="7" height="68" rx="3" fill="#E9EFF6" stroke="none" stroke-width="1"/>
+<rect x="1135" y="225" width="7" height="59" rx="3" fill="#142842" stroke="none" stroke-width="1"/>
+<rect x="1145" y="216" width="7" height="68" rx="3" fill="#E9EFF6" stroke="none" stroke-width="1"/>
+<rect x="1145" y="265" width="7" height="19" rx="3" fill="#142842" stroke="none" stroke-width="1"/>
+<rect x="1155" y="216" width="7" height="68" rx="3" fill="#E9EFF6" stroke="none" stroke-width="1"/>
+<rect x="1155" y="241" width="7" height="43" rx="3" fill="#142842" stroke="none" stroke-width="1"/>
+</g>
+<path d="M44 472H1156" fill="none" stroke="#CBD7E5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="45" y="524" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#00776D" letter-spacing="0">First pass</text>
+<text x="45" y="561" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#142842" letter-spacing="0">Use the embedding alone.</text>
+<path d="M415 506v59" fill="none" stroke="#CBD7E5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="461" y="524" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" fill="#1B57C8" letter-spacing="0">Later passes</text>
+<text x="461" y="561" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" text-anchor="start" fill="#142842" letter-spacing="0">Add the normalized output to the original embedding.</text>
+</svg>
